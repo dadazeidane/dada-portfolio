@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "experience": "Expérience",
+    "education": "Formation",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "contact": "Contact",
+    "download": "Télécharger CV"
+  },
+  "hero": {
+    "name": "Dada Zeidane",
+    "title": "Étudiante en Master M2 – Systèmes d'Information",
+    "location": "Soukouk, Nouakchott, Mauritanie",
+    "available": "À l'écoute d'opportunités",
+    "description": "Étudiante passionnée par les systèmes d'information et les technologies du numérique, en cours de Master M2 à la Faculté des Sciences et Techniques de Nouakchott."
+  },
+  "experience": {
+    "title": "Expériences",
+    "items": []
+  },
+  "education": {
+    "title": "Diplômes et Formations",
+    "items": [
+      {
+        "degree": "Master M2 – Systèmes d'Information (en cours)",
+        "school": "Faculté des Sciences et Techniques",
+        "location": "Nouakchott, Mauritanie",
+        "period": "En cours"
+      },
+      {
+        "degree": "Licence – Développement, Administration, Internet et Intranet",
+        "school": "Faculté des Sciences et Techniques",
+        "location": "Nouakchott, Mauritanie",
+        "period": "Obtenu"
+      },
+      {
+        "degree": "Baccalauréat C – Sciences exactes, Mention Passable",
+        "school": "Lycée d'Excellence",
+        "location": "Nouakchott, Mauritanie",
+        "period": "Obtenu"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Compétences",
+    "frontend": "Front-end",
+    "backend": "Back-end",
+    "database": "Base de données",
+    "security": "Sécurité",
+    "tools": "Outils",
+    "other": "Autres"
+  },
+  "languages": {
+    "title": "Langues",
+    "items": [
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle"
+      },
+      {
+        "name": "Français",
+        "level": "Intermédiaire avancé"
+      },
+      {
+        "name": "Anglais",
+        "level": "Intermédiaire"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "dadeezeidane@gmail.com",
+    "phone": "+222 26 91 99 33",
+    "location": "Soukouk, Nouakchott, Mauritanie"
+  },
+  "social": {
+    "github": "",
+    "twitter": "",
+    "linkedin": "Dade Zeidane",
+    "facebook": ""
+  }
+}

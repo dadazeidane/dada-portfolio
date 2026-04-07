@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "experience": "Experience",
+    "education": "Education",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact",
+    "download": "Download CV"
+  },
+  "hero": {
+    "name": "Dada Zeidane",
+    "title": "Master M2 Student – Information Systems",
+    "location": "Soukouk, Nouakchott, Mauritania",
+    "available": "Open to opportunities",
+    "description": "Passionate student in information systems and digital technologies, currently pursuing a Master M2 at the Faculty of Sciences and Techniques in Nouakchott."
+  },
+  "experience": {
+    "title": "Experience",
+    "items": []
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "degree": "Master M2 – Information Systems (ongoing)",
+        "school": "Faculty of Sciences and Techniques",
+        "location": "Nouakchott, Mauritania",
+        "period": "Ongoing"
+      },
+      {
+        "degree": "Bachelor's – Development, Administration, Internet & Intranet",
+        "school": "Faculty of Sciences and Techniques",
+        "location": "Nouakchott, Mauritania",
+        "period": "Completed"
+      },
+      {
+        "degree": "High School Diploma (Science C), Pass grade",
+        "school": "Lycée d'Excellence",
+        "location": "Nouakchott, Mauritania",
+        "period": "Completed"
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Front-end",
+    "backend": "Back-end",
+    "database": "Database",
+    "security": "Security",
+    "tools": "Tools",
+    "other": "Other"
+  },
+  "languages": {
+    "title": "Languages",
+    "items": [
+      {
+        "name": "Arabic",
+        "level": "Native language"
+      },
+      {
+        "name": "French",
+        "level": "Upper intermediate"
+      },
+      {
+        "name": "English",
+        "level": "Intermediate"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "dadeezeidane@gmail.com",
+    "phone": "+222 26 91 99 33",
+    "location": "Soukouk, Nouakchott, Mauritania"
+  },
+  "social": {
+    "github": "",
+    "twitter": "",
+    "linkedin": "Dade Zeidane",
+    "facebook": ""
+  }
+}
